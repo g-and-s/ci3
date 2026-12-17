@@ -4,14 +4,12 @@
 
 CI3GS קוראת את פרטי הצ'ק (פס MICR, זיהוי תווים ותמונות), מפקידה לבנק ומעלה ל-[cheX](https://app.chex.co.il).
 
-## הורדה
-את הגרסה האחרונה מורידים מדף **[Releases](https://github.com/g-and-s/ci3/releases/latest)**:
+## הורדה – גרסה 7.1.0.5
+- **[CI3GS_Setup-7.1.0.5.msi](https://github.com/g-and-s/ci3/raw/main/releases/7.1.0.5/CI3GS_Setup-7.1.0.5.msi)** – התקנה חדשה, או שדרוג של גרסה קודמת. השדרוג שומר את ההגדרות, את הארכיון ואת ההגדרות להעברת קבצים לבנק.
+- **[ci3gs-7.1.0.5-update.zip](https://github.com/g-and-s/ci3/raw/main/releases/7.1.0.5/ci3gs-7.1.0.5-update.zip)** – חבילת עדכון. בדרך כלל אין צורך להוריד אותה: התוכנה מתעדכנת אוטומטית, ושואלת בהפעלה הבאה אם להתקין. במחשב בלי אינטרנט אפשר לעדכן מהקובץ דרך מסך "אודות" ← "עדכן גירסת תוכנה".
+- **[SHA256SUMS.txt](releases/7.1.0.5/SHA256SUMS.txt)** – חתימות SHA-256 לבדיקת הקבצים.
 
-- **`CI3GS_Setup-<גרסה>.msi`** – התקנה חדשה, או שדרוג של גרסה קודמת. השדרוג שומר את ההגדרות, את הארכיון ואת ההגדרות להעברת קבצים לבנק.
-- **`ci3gs-<גרסה>-update.zip`** – חבילת עדכון. בדרך כלל אין צורך להוריד אותה: התוכנה מתעדכנת אוטומטית, ושואלת בהפעלה הבאה אם להתקין. במחשב בלי אינטרנט אפשר לעדכן מהקובץ דרך מסך "אודות" ← "עדכן גירסת תוכנה".
-- **`SHA256SUMS.txt`** – חתימות SHA-256 לבדיקת הקבצים.
-
-מה חדש בכל גרסה: בהערות הגרסה בדף ה-Releases.
+**[מה חדש בגרסה 7.1.0.5](releases/7.1.0.5/)** · [כל הגרסאות](releases/)
 
 ## דרישות
 - Windows עם ‎.NET Framework 4.5 ומעלה
@@ -24,5 +22,5 @@ CI3GS קוראת את פרטי הצ'ק (פס MICR, זיהוי תווים ותמ�
 
 ### English
 CI3GS is G&S Payment Automation's Windows client for Panini cheque scanners. It reads cheques (MICR, OCR, images), deposits to the bank and uploads to cheX.
-Download the installer from [Releases](https://github.com/g-and-s/ci3/releases/latest). This repository holds releases only; the source code is private.
+Download: [CI3GS_Setup-7.1.0.5.msi](https://github.com/g-and-s/ci3/raw/main/releases/7.1.0.5/CI3GS_Setup-7.1.0.5.msi) · all versions in [releases/](releases/). This repository holds installers only; the source code is private.
 Support: +972-3-6481150.
