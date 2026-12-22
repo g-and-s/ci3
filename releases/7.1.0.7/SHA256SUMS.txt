@@ -1,0 +1,2 @@
+a2fe95ccfceb0b7b572920c1ffa8bfff1c2c8621d555efd33c4d77db7fe55093  CI3GS_Setup-7.1.0.7.msi
+62cd81b9feba1cca514ec103c0ba30f514cc6fb3910d98f95ca01256fa3724d5  ci3gs-7.1.0.7-update.zip
