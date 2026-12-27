@@ -9,6 +9,10 @@ CI3GS קוראת את פרטי הצ'ק (פס MICR, זיהוי תווים ותמ�
 - **[ci3gs-7.1.0.11-update.zip](https://github.com/g-and-s/ci3/raw/main/releases/7.1.0.11/ci3gs-7.1.0.11-update.zip)** – חבילת עדכון. בדרך כלל אין צורך להוריד אותה: התוכנה מתעדכנת אוטומטית, ושואלת בהפעלה הבאה אם להתקין. במחשב בלי אינטרנט אפשר לעדכן מהקובץ דרך מסך "אודות" ← "עדכן גירסת תוכנה".
 - **[SHA256SUMS.txt](releases/7.1.0.11/SHA256SUMS.txt)** – חתימות SHA-256 לבדיקת הקבצים.
 
+**קישורים קבועים לגרסה האחרונה** (הכתובת לא משתנה בין גרסאות):
+- התקנה: https://github.com/g-and-s/ci3/raw/main/latest/Install_Ci3GS.zip
+- עדכון: https://github.com/g-and-s/ci3/raw/main/latest/ci3gs-update.zip
+
 **[מה חדש בגרסה 7.1.0.11](releases/7.1.0.11/)** · [כל הגרסאות](releases/)
 
 ## דרישות
